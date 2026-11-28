@@ -1,4 +1,5 @@
-// Names: Jimmy Last, Tuukka Junnikkala and Topias Saarela
+// Group members: Jimmy Last, Tuukka Junnikkala and Topias Saarela
+// GitHub repository: https://github.com/TJ-Elite/JTKJ-PicoRTOS-Project
 
 #include <ctype.h>
 #include <math.h>
@@ -26,7 +27,7 @@
 #define DEBOUNCE_MS 50U
 #define INTEGRATION_TIME_MS 100U
 #define DEBUG_PRINT_INTERVAL_MS 1000U // How often the sensor debug line is repeated while the symbol stays the same.
-#define HOLD_TO_SEND_MS 1000U      // Duration button 2 must be pressed to insert a newline and send.
+#define HOLD_TO_SEND_MS 1000U         // Duration button 2 must be pressed to insert a newline and send.
 
 // Accelerometer definitions.
 #define NO_ACCEL_VALUE (-100.0f)
