@@ -1,4 +1,4 @@
-JTKJ Pico W Morse Communication Project – Tier 2
+JTKJ Pico W Morse Communication Project – Tier 2 （Used chatgpt to conclude the project and polish the document so where.
 
 Group members: Emirhan and Shile
 
