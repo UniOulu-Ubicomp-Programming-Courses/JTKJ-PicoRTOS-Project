@@ -47,13 +47,13 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, READONLY, DEBUGGING, OCTETS
  21 .debug_rnglists 00002695  00000000  00000000  00079688  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 22 .debug_line   000277cd  00000000  00000000  0007bd1d  2**0
+ 22 .debug_line   000277ca  00000000  00000000  0007bd1d  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 23 .debug_str    0000c8a9  00000000  00000000  000a34ea  2**0
+ 23 .debug_str    0000c8a9  00000000  00000000  000a34e7  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 24 .debug_frame  00005aa4  00000000  00000000  000afd94  2**2
+ 24 .debug_frame  00005aa4  00000000  00000000  000afd90  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 25 .debug_line_str 00000349  00000000  00000000  000b5838  2**0
+ 25 .debug_line_str 00000349  00000000  00000000  000b5834  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 /home/student/jtkj-projects/students/JTKJ-PicoRTOS-Project/build/hat_app.elf:     file format elf32-littlearm

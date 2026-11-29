@@ -125,7 +125,9 @@ int main(void)
         fatal_error();
     }
     
-    vTaskCoreAffinitySet(usb_handle, 1u << 0);
+// keep usb processing on core 0, as the course examples do
+#if (configNUMBER_OF_CORES > 1)
+        vTaskCoreAffinitySet(usb_handle, 1u << 0);
 #endif
 
     /*
