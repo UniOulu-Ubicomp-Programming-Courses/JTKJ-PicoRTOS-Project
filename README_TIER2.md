@@ -1,6 +1,6 @@
 JTKJ Pico W Morse Communication Project – Tier 2
 
-Group members:** Emirhan and Shile
+Group members: Emirhan and Shile
 
 1. Project Overview
 
